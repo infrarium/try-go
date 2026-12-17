@@ -1,0 +1,11 @@
+dist/
+*.tmp
+try-go
+__pycache__/
+*.pyc
+mise.local.toml
+mise.local.lock
+.DS_Store
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,11 @@
+# Dev-only tools for try-go. The Go toolchain is pinned globally in
+# ~/.config/mise/config.toml because go.mod already declares it.
+# vhs records the demos/*.tape files into demos/*.gif via `make demos`.
+[tools]
+"aqua:charmbracelet/vhs" = "0.12.1"
+# vhs drives a ttyd web terminal to capture a tape, and vhs 0.12.1
+# refuses to run against anything older than ttyd 1.7.2.
+# ffmpeg is also required, and is deliberately not pinned here: every
+# distro ships it, and the mise registry has no small linux binary for
+# it. demos/record.sh checks for it instead.
+"aqua:tsl0922/ttyd" = "1.7.2"
